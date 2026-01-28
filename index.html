@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Alsham-House</title>
+  <meta name="description" content="Fine Taste Restaurant offers delicious meals with an inclusive and accessible dining experience." />
+
+  <link rel="stylesheet" href="style.css">
+  
+
+</head>
+<script src="config.js" ></script>
+<body>
+
+  <!-- Skip Link -->
+  <a href="#main-content" class="sr-only focus:not-sr-only">
+    Skip to main content
+  </a>
+
+  <!-- HEADER -->
+  <header role="banner">
+    <nav role="navigation" aria-label="Main navigation">
+      <h1>Alsham-House</h1>
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="darkModeBtn" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main id="main-content">
+
+    <!-- HERO SECTION -->
+    <section aria-labelledby="hero-title">
+      <h2 id="hero-title">Welcome to Alsham-House Restaurant</h2>
+      <p style="font-size: 20px;">Come to us and have the best Syrian dishes ever</p>
+      <button aria-label="Reserve a table">Reserve a Table</button>
+    </section>
+
+    <!-- LOCATION SECTION -->
+<section id="location" aria-labelledby="location-title">
+  <h2 id="location-title">Our Location</h2>
+  <p>Visit us at the heart of Damascus, Syria. Find us easily and enjoy our delicious Syrian cuisine!</p>
+
+ 
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1920.1234567890!2d36.2801234567!3d33.5134567890!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x152f7abcdef1234%3A0x56789abcdef!2sAlsham-House%20Restaurant!5e0!3m2!1sen!2s!4v1690000000000!5m2!1sen!2s" 
+    width="100%" 
+    height="400" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy" 
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</section>
+<hr>
+
+
+    <!-- MENU SECTION -->
+    <section id="menu" aria-labelledby="menu-title">
+      <h2 id="menu-title">Our Menu</h2>
+
+      <article>
+        <h3>Appetizers</h3>
+        <ul>
+          <li class="menu-item">
+            <img src="photos/Hummus.jpg" alt="Hummus" class="menu-img">
+            <span class="menu-item-text">Hummus — $5</span>
+          </li>
+          <li class="menu-item">
+            <img src="photos/tabbouleh.jpg" alt="Tabbouleh" class="menu-img">
+            <span class="menu-item-text">Tabbouleh — $4</span>
+          </li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Main Dishes</h3>
+        <ul>
+          <li class="menu-item">
+            <img src="photos/Mixed-grill.jpg" alt="Mixed Grill" class="menu-img">
+            <span class="menu-item-text">Mixed Grill — $15</span>
+          </li>
+          <li class="menu-item">
+            <img src="photos/Grilled-chiken.jpg" alt="Grilled Chicken" class="menu-img">
+            <span class="menu-item-text">Grilled Chicken — $12</span>
+          </li>
+        </ul>
+      </article>
+    </section>
+    <hr>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About Us</h2>
+      <p style="font-size: medium;">
+       Alsham-House is an old and unique restaurant in Damascus city, Syria, making and presenting the best Syrian food in the Middle East. Visitors always come here for a traditional dinner and happy times. Welcome anytime.
+      </p>
+    </section>
+    <hr>
+
+    <!-- GALLERY SECTION -->
+     <h2 style="text-align: center; font-size: xx-large;">Gallery</h2>
+    <section id="gallery" aria-labelledby="gallery-title">
+      <figure><img src="photos/mixed-grill.jpg" alt="A plate of mixed grilled food" /></figure>
+      <figure><img src="photos/tabbouleh.jpg" alt="A plate of tabbouleh salad"/></figure>
+      <figure><img src="photos/menu.jpg" alt="our menu"/></figure>
+      <figure><img src="photos/resp1.jpg" alt="a local view"/></figure>
+      <figure><img src="photos/vibe.jpg" alt="some vibes"/></figure>  
+    </section>
+    <hr>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact Us</h2>
+      <form aria-label="Contact form">
+        <label for="name">Name</label>
+        <input id="name" type="text" required />
+
+        <label for="email">Email</label>
+        <input id="email" type="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message"></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+  </main>
+  <hr>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <nav aria-label="Footer navigation">
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#terms">Terms of Service</a>
+      <a href="#accessibility">Accessibility Statement</a>
+    </nav>
+    <p>© 2026 Alsham-House restaurant. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
